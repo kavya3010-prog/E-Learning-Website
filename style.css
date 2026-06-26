@@ -1,0 +1,839 @@
+/* ===============================
+   GOOGLE FONT & RESET
+================================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7ff;
+    color:#222;
+    transition:.4s;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.title{
+    text-align:center;
+    font-size:2.5rem;
+    color:#5b3df5;
+    margin-bottom:40px;
+    font-weight:700;
+}
+
+/* ===============================
+   HEADER
+================================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo i{
+    color:#6a5cff;
+    font-size:32px;
+}
+
+.logo h2{
+    color:#6a5cff;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#6a5cff;
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+}
+
+.icons i{
+    cursor:pointer;
+    font-size:20px;
+    color:#444;
+    transition:.3s;
+}
+
+.icons i:hover{
+    color:#6a5cff;
+}
+
+#menuBtn{
+    display:none;
+}
+
+/* ===============================
+   HERO
+================================= */
+
+.hero{
+    padding:150px 8% 80px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:60px;
+    align-items:center;
+}
+
+.hero-text h1{
+    font-size:3.5rem;
+    color:#2d2d2d;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-image img{
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    background:#6a5cff;
+    color:#fff;
+    padding:14px 28px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#4e3dff;
+}
+
+.btn2{
+    border:2px solid #6a5cff;
+    color:#6a5cff;
+    padding:14px 28px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn2:hover{
+    background:#6a5cff;
+    color:#fff;
+}
+
+/* ===============================
+   SEARCH
+================================= */
+
+.search-section{
+    width:85%;
+    margin:20px auto 70px;
+    display:flex;
+    justify-content:center;
+}
+
+.search-section input{
+    width:70%;
+    padding:15px;
+    border:2px solid #ddd;
+    border-radius:10px 0 0 10px;
+    outline:none;
+}
+
+.search-section button{
+    border:none;
+    background:#6a5cff;
+    color:#fff;
+    padding:15px 30px;
+    border-radius:0 10px 10px 0;
+    cursor:pointer;
+}
+
+.search-section button:hover{
+    background:#5847ff;
+}
+
+/* ===============================
+   CATEGORIES
+================================= */
+
+.categories{
+    padding:80px 8%;
+}
+
+.category-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:45px;
+    color:#6a5cff;
+    margin-bottom:20px;
+}
+
+.card h3{
+    color:#333;
+}
+
+/* ===============================
+   COURSES
+================================= */
+
+.courses{
+    padding:80px 8%;
+}
+
+.course-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.course{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.course:hover{
+    transform:translateY(-10px);
+}
+
+.course img{
+    height:220px;
+    object-fit:cover;
+}
+
+.course h3{
+    padding:18px;
+    color:#333;
+}
+
+.course p{
+    padding:0 18px;
+    color:#777;
+}
+
+.course span{
+    display:block;
+    padding:18px;
+    color:#ff9800;
+    font-weight:600;
+}
+
+.course button{
+    margin:0 18px 20px;
+    width:calc(100% - 36px);
+    padding:12px;
+    border:none;
+    background:#6a5cff;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.course button:hover{
+    background:#5747ff;
+}
+
+/* ===============================
+   STATS
+================================= */
+
+.stats{
+    margin:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.stats div{
+    background:#6a5cff;
+    color:#fff;
+    text-align:center;
+    padding:35px;
+    border-radius:15px;
+}
+
+.stats h2{
+    font-size:2.3rem;
+}
+
+.stats p{
+    margin-top:10px;
+    font-size:18px;
+}
+/* ===============================
+   TEACHERS SECTION
+================================= */
+
+.teachers{
+    padding:80px 8%;
+    background:#f8f9ff;
+}
+
+.teacher-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.teacher{
+    background:#fff;
+    padding:30px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.teacher:hover{
+    transform:translateY(-10px);
+}
+
+.teacher img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    margin:auto;
+    border:5px solid #6a5cff;
+}
+
+.teacher h3{
+    margin-top:20px;
+    color:#333;
+}
+
+.teacher p{
+    margin-top:8px;
+    color:#777;
+}
+
+/* ===============================
+   REVIEWS SECTION
+================================= */
+
+.reviews{
+    padding:80px 8%;
+}
+
+.review-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.review{
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.review:hover{
+    transform:translateY(-8px);
+}
+
+.review p{
+    color:#555;
+    line-height:1.8;
+    font-size:16px;
+}
+
+.review h4{
+    margin-top:20px;
+    color:#6a5cff;
+}
+
+/* ===============================
+   CONTACT SECTION
+================================= */
+
+.contact{
+    padding:80px 8%;
+    background:#f8f9ff;
+}
+
+.contact form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:15px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    transition:.3s;
+    font-size:16px;
+}
+
+.contact input:focus,
+.contact textarea:focus{
+    border-color:#6a5cff;
+}
+
+.contact textarea{
+    min-height:180px;
+    resize:none;
+}
+
+.contact button{
+    border:none;
+    background:#6a5cff;
+    color:#fff;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.contact button:hover{
+    background:#4f40ff;
+}
+
+/* ===============================
+   NEWSLETTER
+================================= */
+
+.newsletter{
+    padding:70px 8%;
+    text-align:center;
+    background:linear-gradient(135deg,#6a5cff,#8f7cff);
+    color:#fff;
+}
+
+.newsletter h2{
+    font-size:2rem;
+    margin-bottom:25px;
+}
+
+.newsletter input{
+    width:60%;
+    max-width:500px;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+}
+
+.newsletter button{
+    margin-left:10px;
+    padding:15px 30px;
+    border:none;
+    background:#fff;
+    color:#6a5cff;
+    font-weight:600;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.newsletter button:hover{
+    background:#f2f2f2;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h2{
+    margin-bottom:10px;
+    color:#6a5cff;
+}
+
+footer p{
+    color:#ccc;
+    margin-bottom:20px;
+}
+
+.social{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.social i{
+    width:45px;
+    height:45px;
+    line-height:45px;
+    text-align:center;
+    border-radius:50%;
+    background:#444;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.social i:hover{
+    background:#6a5cff;
+    transform:scale(1.1);
+}
+/* ===============================
+   DARK MODE
+================================= */
+
+body.dark{
+    background:#121212;
+    color:#ffffff;
+}
+
+body.dark header{
+    background:#1e1e1e;
+    box-shadow:0 4px 12px rgba(255,255,255,.05);
+}
+
+body.dark nav ul li a,
+body.dark .logo h2,
+body.dark .icons i{
+    color:#ffffff;
+}
+
+body.dark .hero-text h1,
+body.dark .title,
+body.dark .course h3,
+body.dark .teacher h3{
+    color:#ffffff;
+}
+
+body.dark .hero-text p,
+body.dark .course p,
+body.dark .teacher p,
+body.dark .review p{
+    color:#dddddd;
+}
+
+body.dark .card,
+body.dark .course,
+body.dark .teacher,
+body.dark .review{
+    background:#1f1f1f;
+    color:#ffffff;
+}
+
+body.dark .contact,
+body.dark .teachers{
+    background:#181818;
+}
+
+body.dark .contact input,
+body.dark .contact textarea,
+body.dark .search-section input{
+    background:#2a2a2a;
+    color:#ffffff;
+    border:2px solid #555;
+}
+
+body.dark footer{
+    background:#000;
+}
+
+/* ===============================
+   BACK TO TOP BUTTON
+================================= */
+
+#topBtn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#6a5cff;
+    color:#fff;
+    font-size:20px;
+    cursor:pointer;
+    display:none;
+    transition:.3s;
+    z-index:999;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+#topBtn:hover{
+    background:#4f40ff;
+    transform:translateY(-5px);
+}
+
+/* ===============================
+   ANIMATIONS
+================================= */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero-text,
+.hero-image,
+.card,
+.course,
+.teacher,
+.review,
+.stats div{
+    animation:fadeUp 1s ease;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media(max-width:991px){
+
+header{
+    padding:18px 5%;
+}
+
+.hero{
+    padding:130px 5% 60px;
+    gap:40px;
+}
+
+.categories,
+.courses,
+.teachers,
+.reviews,
+.contact{
+    padding:70px 5%;
+}
+
+.newsletter input{
+    width:100%;
+    margin-bottom:15px;
+}
+
+.newsletter button{
+    margin-left:0;
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+    position:absolute;
+    top:80px;
+    left:-100%;
+    width:100%;
+    background:#fff;
+    transition:.4s;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+body.dark nav{
+    background:#1e1e1e;
+}
+
+nav.active{
+    left:0;
+}
+
+nav ul{
+    flex-direction:column;
+    padding:20px;
+    gap:20px;
+}
+
+#menuBtn{
+    display:block;
+}
+
+.hero{
+    text-align:center;
+}
+
+.buttons{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.search-section{
+    flex-direction:column;
+    gap:10px;
+}
+
+.search-section input{
+    width:100%;
+    border-radius:10px;
+}
+
+.search-section button{
+    border-radius:10px;
+}
+
+.hero-text h1{
+    font-size:2.5rem;
+}
+
+.title{
+    font-size:2rem;
+}
+
+.newsletter input{
+    width:100%;
+}
+
+.newsletter button{
+    width:100%;
+}
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:500px){
+
+.hero-text h1{
+    font-size:2rem;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.course-container,
+.teacher-box,
+.review-container,
+.category-box{
+    grid-template-columns:1fr;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+.icons{
+    gap:15px;
+}
+
+}
+
+/* ===============================
+   EXTRA HOVER EFFECTS
+================================= */
+
+.card:hover,
+.course:hover,
+.teacher:hover,
+.review:hover{
+    box-shadow:0 20px 35px rgba(106,92,255,.25);
+}
+
+.btn,
+.btn2,
+.course button,
+.contact button,
+.newsletter button{
+    transition:all .3s ease;
+}
+
+.course button:hover,
+.contact button:hover,
+.newsletter button:hover{
+    transform:scale(1.03);
+}
+
+/* ===============================
+   CUSTOM SCROLLBAR
+================================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ececec;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#6a5cff;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#4f40ff;
+}
